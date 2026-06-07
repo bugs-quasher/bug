@@ -1,0 +1,129 @@
+================================================================================
+                            BUG INFORMATION FILE
+================================================================================
+
+1. WHAT IS A "BUG"?
+================================================================================
+The term "bug" has two main meanings:
+
+- In software development: A bug is an error, flaw, or fault in a computer program
+  that causes it to produce an incorrect or unexpected result, or to behave in
+  unintended ways.
+
+- In biology: A bug (order Hemiptera) is a type of insect with piercing-sucking
+  mouthparts. Examples include aphids, cicadas, and shield bugs.
+
+================================================================================
+2. SOFTWARE BUGS – KEY INFORMATION
+================================================================================
+
+Origin of the term:
+- The term "bug" has been used in engineering since the 1870s.
+- The famous "first computer bug" was a moth found trapped in a relay of the
+  Harvard Mark II computer in 1947. The team taped it into their logbook with
+  the note: "First actual case of bug being found."
+
+Common types of software bugs:
+| Type              | Description                                    |
+|-------------------|------------------------------------------------|
+| Syntax error      | Code violates language rules (won't compile)  |
+| Logic error       | Program runs but produces wrong output        |
+| Runtime error     | Crash or exception during execution           |
+| Off-by-one error  | Loop iterates one too many or too few times   |
+| Race condition    | Timing-dependent failure (multi-threading)    |
+| Memory leak       | Program fails to release unused memory        |
+| Security bug      | Vulnerability that can be exploited            |
+
+Bug lifecycle (typical):
+1. Discovered  →  2. Reported  →  3. Triaged  →  4. Assigned
+5. Fixed       →  6. Tested    →  7. Closed / Verified
+
+Famous historical bugs:
+- Y2K bug (year 2000 date handling)
+- Therac-25 radiation overdose (race condition)
+- Mars Climate Orbiter (metric vs imperial units mismatch)
+- Heartbleed (OpenSSL security vulnerability)
+
+================================================================================
+3. BIOLOGICAL BUGS (ORDER HEMIPTERA) – KEY INFORMATION
+================================================================================
+
+Characteristics:
+- Piercing-sucking mouthparts (rostrum or "beak")
+- Two pairs of wings (front wings partially hardened)
+- Incomplete metamorphosis (no pupal stage)
+
+Common examples:
+- Aphids
+- Cicadas
+- Leafhoppers
+- Shield/stink bugs
+- Bed bugs (Cimex lectularius)
+
+Important note: Not all insects are "true bugs" (Hemiptera). Beetles, ants,
+butterflies, and flies are NOT classified as true bugs, even though people
+often call them "bugs" casually.
+
+================================================================================
+4. BUG TRACKING & MANAGEMENT (FOR DEVELOPERS)
+================================================================================
+
+Popular bug tracking tools:
+| Tool               | Best for                     |
+|--------------------|------------------------------|
+| GitHub Issues      | Integrated with GitHub repos |
+| Jira               | Large teams/Agile workflows  |
+| Bugzilla           | Open source projects         |
+| Trello             | Small teams / simple tracking|
+| Linear             | Modern, fast-paced teams     |
+
+Essential parts of a good bug report:
+1. Summary / Title (short and clear)
+2. Steps to reproduce (exact sequence)
+3. Expected result (what should happen)
+4. Actual result (what happens instead)
+5. Environment (OS, browser, version, etc.)
+6. Screenshots or logs (if helpful)
+7. Severity / Priority level
+
+Severity levels (example):
+- Critical   → System crash, data loss
+- High       → Major feature broken
+- Medium     → Minor feature broken, workaround exists
+- Low        → Cosmetic issue, typo
+- Trivial    → Nitpick, not affecting functionality
+
+================================================================================
+5. FUN FACTS & MISCELLANEOUS
+================================================================================
+
+- Debugging is the process of finding and removing bugs. The term "debugging"
+  was popularized by Grace Hopper.
+
+- A "bug" that turns out to be user error is called "user error" or 
+  "PEBKAC" (Problem Exists Between Keyboard And Chair).
+
+- "Heisenbug" is a bug that disappears or changes behavior when you try to
+  observe or debug it (named after the Heisenberg uncertainty principle).
+
+- A "ghost bug" is one that is reported but cannot be reproduced.
+
+- "Bug bounties" are rewards paid to security researchers who find and report
+  vulnerabilities in software.
+
+================================================================================
+6. QUICK REFERENCE – BUG QUOTES
+================================================================================
+
+"It's not a bug – it's an undocumented feature." – Anonymous developer
+
+"Any sufficiently advanced bug is indistinguishable from a feature." 
+– Rich Kulawiec
+
+"Debugging is twice as hard as writing the code in the first place. Therefore,
+if you write the code as cleverly as possible, you are, by definition, not
+smart enough to debug it." – Brian Kernighan
+
+================================================================================
+END OF FILE
+================================================================================
